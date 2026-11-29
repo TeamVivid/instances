@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:18:37.078Z",
+  "generated_at": "2026-11-29T19:46:03.815Z",
   "instances": [
     {
       "url": "https://vivid.errexe.xyz",
@@ -7,7 +7,7 @@
       "proxy": true,
       "cloudflare": true,
       "reachable": true,
-      "version": "c26ca5b",
+      "version": "2b6248d",
       "versions_behind": 0,
       "custom_source": false,
       "source_url": "https://github.com/TeamVivid/Vivid",
