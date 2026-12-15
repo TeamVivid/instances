@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-12-14T15:06:20.844Z",
+  "generated_at": "2026-12-15T12:22:09.691Z",
   "instances": [
     {
       "url": "https://vivid.errexe.xyz",
       "region": "DE",
       "proxy": true,
       "cloudflare": true,
-      "reachable": true,
-      "version": "4c0b454",
-      "versions_behind": 0,
-      "custom_source": false,
-      "source_url": "https://github.com/TeamVivid/Vivid",
-      "custom_privacy_policy": false,
-      "privacy_policy_url": null
+      "reachable": false,
+      "version": "unreachable",
+      "versions_behind": null,
+      "custom_source": null,
+      "source_url": null,
+      "custom_privacy_policy": null,
+      "privacy_policy_url": null,
+      "error": "HTTP 502"
     }
   ]
 }
